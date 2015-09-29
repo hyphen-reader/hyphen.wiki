@@ -1,3 +1,3 @@
 # Welcome to the Hyphen Reader wiki!
 
-Checkout the sidebar for a list of articles.
+Check out the sidebar for a list of articles.
