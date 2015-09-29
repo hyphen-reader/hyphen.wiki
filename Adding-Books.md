@@ -1,7 +1,3 @@
-**[‹ Back to Wiki](https://github.com/hyphen-reader/hyphen/wiki/)**
-
-***
-
 # Via iTunes
 
 ## 1.) Plug in your device, and open iTunes
