@@ -1,4 +1,6 @@
-### [‹ Back to Wiki](/wiki)
+**[‹ Back to Wiki](https://github.com/hyphen-reader/hyphen/wiki/)**
+
+***
 
 # Via iTunes
 
