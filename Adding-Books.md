@@ -1,4 +1,4 @@
-# Via iTunes
+# Adding ePubs through iTunes
 
 ## 1.) Plug in your device, and open iTunes
 
@@ -18,7 +18,7 @@ Click on **Apps** in the left sidebar, then **scroll down in the right pane** un
 
 ## 4.) Add your ePubs
 
-You can drag your ePubs directly into the "Hyphen Documents" pane, or using the 'Add...' button further down.
+You can drag your ePubs directly into the "Hyphen Documents" pane, or using the "Add..." button further down.
 
 ![](https://i.imgur.com/jvWIc66.png)
 
