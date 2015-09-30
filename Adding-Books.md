@@ -12,7 +12,7 @@ Click on your device in the top toolbar of iTunes.
 
 ## 3.) File Sharing
 
-Click on **Apps** in the left sidebar, then **scroll down in the right pane** until you see **iTunes File Sharing**.
+Click on **Apps** in the left sidebar, then **scroll down in the right pane** until you see **File Sharing**.
 
 ![](https://i.imgur.com/KkKGGjY.png)
 
