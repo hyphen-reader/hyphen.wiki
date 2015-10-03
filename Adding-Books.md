@@ -18,8 +18,9 @@ Click on **Apps** in the left sidebar, then **scroll down in the right pane** un
 
 ## 4.) Add your ePubs
 
-You can drag your ePubs directly into the "Hyphen Documents" pane, or using the "Add..." button further down.
+You can drag your ePubs directly into the "Hyphen Documents" pane, or using the "Add..." button further down. Hyphen will automatically detect and import these ePubs into your library.
 
 ![](https://i.imgur.com/jvWIc66.png)
 
 ![](https://i.imgur.com/ovRDE9S.png)
+
