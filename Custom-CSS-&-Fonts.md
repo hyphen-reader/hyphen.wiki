@@ -10,6 +10,6 @@ You can also use separate styling for Hyphen's Night Mode using the `html.hyphen
 
 ```css
 html.hyphen-night-mode img {
-    -webkit-filter: grayscale(1); /* makes all images grayscale */
+   -webkit-filter: grayscale(1) invert(1);; /* makes all images grayscale */
 }
 ```
