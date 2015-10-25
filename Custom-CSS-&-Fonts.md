@@ -1,6 +1,6 @@
 ## Fonts
 
-Adding fonts is a simple as dropping them into Hyphen's Documents in iTunes (or iFunBox). `.otf` and `.ttf` fonts are supported.
+Adding fonts is as simple as dropping them into Hyphen's Documents in iTunes (or iFunBox). `.otf` and `.ttf` fonts are supported.
 
 ## CSS
 
