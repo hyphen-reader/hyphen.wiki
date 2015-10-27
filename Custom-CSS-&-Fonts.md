@@ -1,10 +1,14 @@
+> **NOTE:**
+> 
+> After adding fonts or CSS, you will need to close and reopen Hyphen for your changes to take effect.
+
 ## Fonts
 
 Adding fonts is as simple as dropping them into Hyphen's Documents in iTunes (or iFunBox). `.otf` and `.ttf` fonts are supported.
 
 ## CSS
 
-Hyphen currently only accepts a single `.css` file placed in its Documents folder. You can use additional assets like images as well by specifying the appropriate path to them.
+Hyphen currently only accepts a single `.css` file placed in its Documents folder. You can use additional assets like images as well by specifying the proper (relative) path to them. This CSS file will be applied to all books.
 
 You can also use separate styling for Hyphen's Night Mode using the `html.hyphen-night-mode` selector. For example:
 
