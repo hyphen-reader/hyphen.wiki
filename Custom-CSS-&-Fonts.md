@@ -4,7 +4,7 @@ Adding fonts is as simple as dropping them into Hyphen's Documents in iTunes (or
 
 ## CSS
 
-Hyphen currently only accepts a single `.css` file placed in its Documents folder. You can use additional assets like images, if you wish, so long as they are in the same directory as your `.css` file.
+Hyphen currently only accepts a single `.css` file placed in its Documents folder. You can use additional assets like images as well by specifying the appropriate path to them.
 
 You can also use separate styling for Hyphen's Night Mode using the `html.hyphen-night-mode` selector. For example:
 
