@@ -2,8 +2,6 @@
 > 
 > After adding fonts or CSS, you will need to close and reopen Hyphen for your changes to take effect.
 
-<font color="red">lol</font>
-
 ## Fonts
 
 Adding fonts is as simple as dropping them into Hyphen's Documents in iTunes (or iFunBox). They'll then appear under the Font List. Both `.otf` and `.ttf` fonts are supported. 
