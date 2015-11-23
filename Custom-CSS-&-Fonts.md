@@ -21,7 +21,7 @@ html.hyphen-night-mode img, html.hyphen-night-mode svg {
 }
 ```
 
-### Overriding Properties
+#### Overriding Properties
 
 You may find that in some cases, that some of your CSS properties don't appear to have any effect. In these cases, using the `!important` declaration will often solve the problem, e.g.:
 
