@@ -20,3 +20,14 @@ html.hyphen-night-mode img, html.hyphen-night-mode svg {
    -webkit-filter: grayscale(1) invert(1);
 }
 ```
+
+### Overriding Properties
+
+You may find that in some cases, that some of your CSS properties don't appear to have any effect. In these cases, using the `!important` declaration will often solve the problem, e.g.:
+
+```css
+body {
+   font-size: 2000px; /* doesn't work */
+   font-size: 2000px !important; /* works */
+}
+```
