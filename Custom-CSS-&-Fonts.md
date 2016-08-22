@@ -10,7 +10,25 @@ Adding fonts is as simple as dropping them into Hyphen's Documents in iTunes (or
 
 Hyphen currently only accepts a single `.css` file placed in its Documents folder. You can use additional assets like images as well by specifying the proper (relative) path to them. This CSS file will be applied to all books.
 
-You can also use separate styling for Hyphen's Night Mode using the `html.hyphen-night-mode` selector. For example:
+#### Overriding Properties
+
+You may find that sometimes your CSS properties don't appear to have any effect. In these cases, using the `!important` declaration will often solve the problem, e.g.:
+
+```css
+body {
+   font-size: 2000px; /* doesn't work */
+   font-size: 2000px !important; /* works */
+}
+```
+
+
+## Special Selectors
+
+There are times when you might want to use certain styling in a particular case. Hyphen provides two selectors to make this easier, for both Night Mode and Footnotes.
+
+#### Night Mode:
+
+Using the `html.hyphen-night-mode` selector. For example:
 
 ```css
 /* makes all images grayscale */
@@ -21,13 +39,14 @@ html.hyphen-night-mode img, html.hyphen-night-mode svg {
 }
 ```
 
-#### Overriding Properties
+#### Within Footnotes:
 
-You may find that in some cases, that some of your CSS properties don't appear to have any effect. In these cases, using the `!important` declaration will often solve the problem, e.g.:
+Using the `html.hyphen-footnote` selector. For example:
 
 ```css
-body {
-   font-size: 2000px; /* doesn't work */
-   font-size: 2000px !important; /* works */
+/* Increases the font size: */
+
+html.html.hyphen-footnote {
+   font-size: 50px !important;
 }
 ```
