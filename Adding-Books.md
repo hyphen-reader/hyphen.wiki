@@ -24,3 +24,8 @@ You can drag your ePubs directly into the "Hyphen Documents" pane, or using the 
 
 ![](https://i.imgur.com/ovRDE9S.png)
 
+# Adding ePubs via eMail
+## 1.) From your computer, email the epub as an attachment to yourself.
+## 2.) On your iDevice, open the email and select the attachment, choose the Hyphen icon and import the book into your library.
+
+
